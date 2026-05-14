@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Login Sencillo</title>
+	<link rel="stylesheet" href="Ccs/estilos.css">
+	<script defer src="Ccs/login.js"></script>
+</head>
+<body>
+	<div class="container" id="loginBox">
+		<h1>Iniciar Sesión</h1>
+		<form id="loginForm" autocomplete="off">
+			<label for="nombre">Nombre:</label>
+			<input type="text" id="nombre" name="nombre" required>
+			<label for="password">Contraseña:</label>
+			<input type="password" id="password" name="password" required>
+			<label for="correo">Correo:</label>
+			<input type="email" id="correo" name="correo" required>
+			<label for="telefono">Teléfono:</label>
+			<input type="tel" id="telefono" name="telefono" required>
+			<button type="submit">Ingresar</button>
+			<div id="mensaje"></div>
+		</form>
+	</div>
+
+</body>
+</html>
